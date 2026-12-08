@@ -1,0 +1,39 @@
+/* =====================================================
+   تصميم لوحة التحكم (إضافات فوق Bootstrap و custom.css)
+   ===================================================== */
+.admin-body { background: var(--bs-body-bg); }
+.admin-side { position: fixed; inset-block: 0; left: 0; width: 250px; background: var(--cafe-dark); color: #e9dccb; z-index: 40; }
+.admin-brand { display: flex; align-items: center; gap: 12px; padding: 20px; border-bottom: 1px solid rgba(255, 255, 255, .1); color: #fff; }
+.admin-brand i { font-size: 1.6rem; color: #f2c391; }
+.admin-brand small { display: block; color: rgba(255, 255, 255, .55); font-size: .72rem; }
+.admin-link { display: flex; align-items: center; gap: 12px; padding: 10px 14px; margin-bottom: 4px; border-radius: 12px; color: rgba(255, 255, 255, .75); text-decoration: none !important; font-size: .92rem; transition: background .15s; }
+.admin-link:hover { background: rgba(255, 255, 255, .08); color: #fff; }
+.admin-link.active { background: var(--bs-primary); color: #fff; font-weight: 600; }
+.admin-link i { font-size: 1.1rem; }
+.admin-offcanvas { background: var(--cafe-dark); width: 270px; }
+.admin-main { margin-left: 250px; min-height: 100vh; }
+.admin-top { position: sticky; top: 0; z-index: 30; padding: 12px 24px; background: color-mix(in srgb, var(--bs-body-bg) 90%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--bs-border-color); }
+@media (max-width: 991.98px) { .admin-main { margin-left: 0; } .admin-top { padding: 10px 14px; } }
+
+/* بطاقات الإحصائيات */
+.stat-card { border: 0; border-radius: 18px; box-shadow: 0 2px 12px rgba(59, 35, 22, .07); height: 100%; }
+.stat-icon { width: 54px; height: 54px; border-radius: 16px; display: grid; place-items: center; font-size: 1.5rem; color: #fff; flex-shrink: 0; }
+.bg-g1 { background: linear-gradient(135deg, #c98a56, #8f4f26); }
+.bg-g2 { background: linear-gradient(135deg, #2e8b57, #1d6b40); }
+.bg-g3 { background: linear-gradient(135deg, #4a90d9, #2b5fa6); }
+.bg-g4 { background: linear-gradient(135deg, #9b6bd6, #6a3fb0); }
+.bg-g5 { background: linear-gradient(135deg, #e5a526, #b9810f); }
+.bg-g6 { background: linear-gradient(135deg, #d9534f, #a1301f); }
+
+/* لوحات وجداول */
+.panel { background: var(--cafe-card); border: 1px solid var(--bs-border-color); border-radius: 18px; padding: 20px; }
+.table > :not(caption) > * > * { background: transparent; }
+.table th { font-size: .75rem; text-transform: uppercase; color: var(--bs-secondary-color); white-space: nowrap; }
+.thumb-sm { width: 46px; height: 46px; border-radius: 12px; overflow: hidden; display: grid; place-items: center; background: linear-gradient(135deg, #f0d9bd, #d9a877); }
+.thumb-sm img { width: 100%; height: 100%; object-fit: cover; }
+.thumb-sm .icon-art { font-size: 1.4rem; }
+.msg-card.unread { border-inline-start: 4px solid var(--bs-primary); }
+.top-rank { width: 28px; height: 28px; border-radius: 50%; background: var(--cafe-soft); display: inline-grid; place-items: center; font-size: .8rem; font-weight: 600; }
+
+/* صفحة دخول المدير */
+.login-wrap { min-height: 100vh; display: grid; place-items: center; padding: 20px; background: linear-gradient(135deg, #3b2316, #6f4630); }
